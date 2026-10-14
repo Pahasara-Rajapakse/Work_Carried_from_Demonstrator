@@ -1,0 +1,215 @@
+﻿(Deliberately kept empty),Name,Email address,Status,Started,Completed,Duration,Grade/100.00,Q. 1 /5.00,Q. 2 /5.00,Q. 3 /5.00,Q. 4 /5.00,Q. 5 /5.00,Q. 6 /5.00,Q. 7 /5.00,Q. 8 /5.00,Q. 9 /5.00,Q. 10 /5.00,Q. 11 /5.00,Q. 12 /5.00,Q. 13 /5.00,Q. 14 /5.00,Q. 15 /5.00,Q. 16 /5.00,Q. 17 /5.00,Q. 18 /5.00,Q. 19 /5.00,Q. 20 /5.00
+1,EC/2022/080 - PATHIRATHNA L.S.M.M.,pathira-ec22080@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:50,19 mins 9 secs,77.5,0,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,5,5
+2,EC/2023/001 - ISURU D.V.A.,isurudv-ec23001@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+3,EC/2023/002 - WIMALASURIYA A.G.H.H.,wimalas-ec23002@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:41,10 mins 24 secs,92.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,5,2.5,2.5
+4,EC/2023/003 - EKANAYAKA K.C.S.,ekanaya-ec23003@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+5,EC/2023/004 - ABISHEAK T.,abishea-ec23004@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:37,6 mins 32 secs,85,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,5
+6,EC/2023/005 - KUMARA A.B.L.D.,kumaraa-ec23005@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+7,EC/2023/006 - RANASINGHE R.A.L.D.,ranasin-ec23006@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:43,12 mins 21 secs,85,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,5,2.5
+8,EC/2023/007 - SOMARATHNE R.M.H.U.P.,somarat-ec23007@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:46,15 mins 18 secs,80,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,5
+9,EC/2023/008 - HARSHANA M.A.R.,harshan-ec23008@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+10,EC/2023/009 - HAKEEM M.H.M.,hakeemm-ec23009@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+11,EC/2023/010 - CROOS A.R.J.,croosar-ec23010@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:51,19 mins 54 secs,77.5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,0,5,2.5,-,2.5,2.5
+12,EC/2023/011 - RANDIMAL L.D.,randima-ec23011@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:45,11 mins 36 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+13,EC/2023/012 - THARUKA K.V.G.S.,tharuka-ec23012@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:51,19 mins 26 secs,67.5,5,5,0,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+14,EC/2023/013 - RAJAPAKSHA V.V.,rajapak-ec23013@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:50,19 mins 6 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+15,EC/2023/014 - DE ALWIS D.D.S.V.,dealwis-ec23014@stu.kln.ac.lk,Finished,3/31/2026 18:34,3/31/2026 18:54,20 mins 1 sec,82.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,-,-
+16,EC/2023/015 - DE SILVA D.S.N.,desilva-ec23015@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:48,16 mins,72.5,5,5,5,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+17,EC/2023/016 - SHARANKAN A.,sharank-ec23016@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:39,9 mins 16 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+18,EC/2023/018 - RASHMIKA N.G.,rashmik-ec23018@stu.kln.ac.lk,Finished,3/31/2026 18:42,3/31/2026 18:57,14 mins 54 secs,92.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,5,2.5,2.5
+19,EC/2023/020 - YESHAN M.P.D.,yeshanm-ec23020@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:49,16 mins 28 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+20,EC/2023/022 - WEERASOORIYA E.I.S.,weeraso-ec23022@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:49,18 mins 38 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+21,EC/2023/023 - KARUNARATHNA W.Y.N.,karunar-ec23023@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:47,15 mins 32 secs,77.5,5,5,0,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+22,EC/2023/024 - ASLIN M.A.M.,aslinma-ec23024@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+23,EC/2023/025 - DHANUNDARA W.W.M.G.,dhanund-ec23025@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:51,17 mins 34 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,0,0,2.5,5
+24,EC/2023/026 - BALASOORIYA B.M.C.D.,balasoo-ec23026@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+25,EC/2023/027 - BANDARA E.M.U.C.,bandara-ec23027@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+26,EC/2023/028 - BANDARANAYAKE W.A.R.P.,bandara-ec23028@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:51,20 mins,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+27,EC/2023/029 - THARAKA B.A.A.S.,tharaka-ec23029@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:43,13 mins 14 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+28,EC/2023/030 - SOYSA H.D.,soysahd-ec23030@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+29,EC/2023/031 - SANDANAYAKA S.D.H.,sandana-ec23031@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:49,16 mins 45 secs,80,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,5,2.5
+30,EC/2023/032 - WICKRAMASINGHE W.W.D.R.S.,wickram-ec23032@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:49,17 mins 43 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+31,EC/2023/033 - KUMARASINGHE D.S.,kumaras-ec23033@stu.kln.ac.lk,Finished,3/31/2026 18:38,3/31/2026 18:47,8 mins 32 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+32,EC/2023/034 - NIRMANI J.K.M.A.,nirmani-ec23034@stu.kln.ac.lk,Finished,3/31/2026 18:37,3/31/2026 18:49,12 mins 16 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+33,EC/2023/035 - KONARA K.M.S.,konarak-ec23035@stu.kln.ac.lk,Finished,3/31/2026 18:34,3/31/2026 18:44,10 mins 25 secs,80,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,0,2.5
+34,EC/2023/036 - KAVEESHA K.V.,kaveesh-ec23036@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:39,7 mins 41 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+35,EC/2023/037 - EKANAYAKE E.K.N.S.,ekanaya-ec23037@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:43,12 mins 48 secs,85,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,5
+36,EC/2023/038 - WICKRAMASINGHE S.D.,wickram-ec23038@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:47,16 mins 50 secs,90,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,5,2.5
+37,EC/2023/039 - DAYARATHNA H.P.C.,dayarat-ec23039@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+38,EC/2023/040 - MUNTHASIR M.R.M.A.,munthas-ec23040@stu.kln.ac.lk,Finished,3/31/2026 18:42,3/31/2026 18:47,4 mins 22 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+39,EC/2023/041 - NETHSARA L.H.H.,nethsar-ec23041@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:43,11 mins 41 secs,65,5,5,5,0,5,0,5,0,5,5,0,5,5,5,5,5,2.5,0,0,2.5
+40,EC/2023/042 - RAJAPAKSHA R.M.M.M.,rajapak-ec23042@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:50,19 mins 23 secs,85,5,5,5,0,5,5,5,5,5,5,5,5,5,0,5,5,2.5,5,5,2.5
+41,EC/2023/043 - MANAMPERI P.P.,manampe-ec23043@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:46,15 mins 2 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+42,EC/2023/044 - W.P.J. PRABHASHWARA,wpjprab-ec23044@stu.kln.ac.lk,Finished,3/31/2026 18:34,3/31/2026 18:45,10 mins 30 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+43,EC/2023/045 - WALGAMA W.R.B.,walgama-ec23045@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:45,15 mins,82.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,0,2.5,0
+44,EC/2023/046 - NISSANKA N.A.P.M.,nissank-ec23046@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:50,18 mins 56 secs,67.5,5,5,0,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+45,EC/2023/047 - ABEYSINGHE SV,abeysin-ec23047@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:45,12 mins 32 secs,87.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,0,5,2.5
+46,EC/2023/048 - BASNAYAKE B.M.M.D.,basnaya-ec23048@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:41,9 mins 7 secs,85,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,0,2.5
+47,EC/2023/049 - CHANDRASIRI S.D.C.R.,chandra-ec23049@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+48,EC/2023/051 - RANSITH W.D.V.Y.,ransith-ec23051@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:50,17 mins 57 secs,85,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,5,0,5,5
+49,EC/2023/052 - KARUNARATHNA A.L.G.P.N.,karunar-ec23052@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:42,8 mins 44 secs,85,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,5
+50,EC/2023/053 - DULSARA W.M.T.,dulsara-ec23053@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:42,12 mins 3 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+51,EC/2023/054 - KAUSHALYA E.G.V.R.,kaushal-ec23054@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:45,11 mins 49 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+52,EC/2023/055 - HAZEB M.A.M.,hazebma-ec23055@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:42,9 mins 38 secs,72.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,0,0
+53,EC/2023/056 - RANAWEERA T.A.T.N.,ranawee-ec23056@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:49,18 mins 36 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+54,EC/2023/057 - THULWAN G.K.R,thulwan-ec23057@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:47,17 mins 9 secs,75,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,0,2.5
+55,EC/2023/060 - JAYASUNDARA J.M.N.A.,jayasun-ec23060@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:49,16 mins 19 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+56,EC/2023/061 - MALHARI K.K.,malhari-ec23061@stu.kln.ac.lk,Finished,3/31/2026 18:37,3/31/2026 18:50,13 mins 7 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,0,5,2.5,0,5,5
+57,EC/2023/062 - THARMAPALAN T.,tharmap-ec23062@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:47,16 mins 15 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+58,EC/2023/063 - NAVARATNAM P.,navarat-ec23063@stu.kln.ac.lk,Finished,3/31/2026 18:39,3/31/2026 18:51,12 mins 32 secs,75,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,0,2.5
+59,EC/2023/065 - DISSANAYAKE W.P.H.G.N.D.,dissana-ec23065@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:43,11 mins 29 secs,82.5,5,5,5,0,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,5,5
+60,EC/2023/066 - SAMAR S.,samars-ec23066@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:46,14 mins 53 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+61,EC/2023/068 - BANDARA B.B.T.H.,bandara-ec23068@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+62,EC/2023/069 - SUBHASHINI J.A.U.,subhash-ec23069@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:40,9 mins 57 secs,85,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,0,2.5
+63,EC/2023/070 - BAWANTHA K.A.S.,bawanth-ec23070@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+64,EC/2023/071 - FERNANDO K.L.S.D.,fernand-ec23071@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+65,EC/2023/072 - GEETHANJANA K.D.C.,gethanj-ec23072@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:44,11 mins 51 secs,80,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,0
+66,EC/2023/077 - JAYALATH D.N.,jayalat-ec23077@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:45,14 mins 9 secs,92.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,5,5
+67,EC/2023/078 - DEEPAL M.A.M.,deepalm-ec23078@stu.kln.ac.lk,Finished,3/31/2026 18:37,3/31/2026 18:55,17 mins 44 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+68,EC/2023/079 - WICKRAMASINGHE W.M.T.B.,wickram-ec23079@stu.kln.ac.lk,Finished,3/31/2026 18:35,3/31/2026 18:48,13 mins 38 secs,80,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,5
+69,EC/2023/080 - MALIKA N.G.L.,malikan-ec23080@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:48,16 mins 9 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+70,EC/2023/081 - WELIWATHTHA W.D.B.U.,weliwat-ec23081@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:46,12 mins 26 secs,70,5,5,5,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,0
+71,EC/2023/082 - NIDARSHANA S.B.A.S.,nidarsh-ec23082@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:44,12 mins 29 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+72,EC/2023/083 - SENANAYAKE R.M.H.M.N.,senanay-ec23083@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+73,EC/2023/084 - MARASINGHA M.P.C.P.,marasin-ec23084@stu.kln.ac.lk,Finished,3/31/2026 18:45,3/31/2026 19:00,14 mins 34 secs,65,5,5,5,5,5,0,5,5,5,5,5,5,5,5,0,0,0,-,-,-
+74,HS/2022/0586 - WEERATHUNGA D.D.,weerath-hs220586@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:44,12 mins 27 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+75,HS/2022/0870 - DE SILVA K.A.V.,desilva-hs220870@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:35,4 mins 17 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+76,HS/2022/1085 - KULARATHNA D.M.P.M.,kularat-hs221085@stu.kln.ac.lk,Finished,3/31/2026 18:34,3/31/2026 18:51,17 mins 9 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+77,PS/2020/272 - SANKALPA W.M.,sankalp-ps20272@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+78,PS/2022/009 - ALVIS M.M.H.L.,alvismm-ps22009@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+79,PS/2022/121 - GIMANSHA K.K.D.R.,gimansh-ps22121@stu.kln.ac.lk,Finished,4/30/2026 15:00,4/30/2026 15:14,13 mins 46 secs,90,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5
+80,PS/2022/350 - WIJESIRIWARDHANA Y.M.I.A.,wijesir-ps22350@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:47,15 mins 30 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+81,PS/2023/006 - UDESHIKA P.D.H.,udeshik-ps23006@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:51,19 mins 29 secs,70,5,5,0,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,0,2.5
+82,PS/2023/008 - WIJESIRI D.P.D.,wijesir-ps23008@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:38,6 mins 36 secs,70,5,5,5,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,0
+83,PS/2023/009 - LAKSHAN W.V.P.,lakshan-ps23009@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:48,16 mins 35 secs,85,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,5,2.5
+84,PS/2023/012 - JAYASEKARA J.P.K.C.N.,jayasek-ps23012@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+85,PS/2023/013 - SANJAYA K.H.V.,sanjaya-ps23013@stu.kln.ac.lk,Finished,3/31/2026 18:40,3/31/2026 18:55,14 mins 56 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+86,PS/2023/014 - NAWOD D.P.R.,nawoddp-ps23014@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:50,19 mins 21 secs,85,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,5,2.5
+87,PS/2023/018 - DESHAN K.K.R.V.,deshank-ps23018@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+88,PS/2023/021 - RAVIKUMAR R.,ravikum-ps23021@stu.kln.ac.lk,Finished,3/31/2026 18:51,3/31/2026 18:55,4 mins 3 secs,90,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,5,2.5
+89,PS/2023/022 - HETTIARACHCHI S.D.,hettiar-ps23022@stu.kln.ac.lk,Finished,3/31/2026 18:43,3/31/2026 18:51,7 mins 47 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+90,PS/2023/026 - AWARJANA W.K.D.,awarjan-ps23026@stu.kln.ac.lk,Finished,3/31/2026 18:34,3/31/2026 18:54,19 mins 34 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+91,PS/2023/027 - PALLEWATHTHA N.P.D.A.,pallewa-ps23027@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:46,14 mins 35 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+92,PS/2023/028 - THARAKI N.H.H.,tharaki-ps23028@stu.kln.ac.lk,Finished,3/31/2026 18:40,3/31/2026 18:52,12 mins 4 secs,77.5,5,5,5,0,5,5,5,5,5,5,0,5,5,5,5,5,2.5,-,2.5,2.5
+93,PS/2023/030 - PATHIRANA L.T.K.,pathira-ps23030@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+94,PS/2023/031 - ABENAYAKA L.M.J.T.,abenaya-ps23031@stu.kln.ac.lk,Finished,3/31/2026 18:46,3/31/2026 18:56,9 mins 53 secs,85,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,5,2.5
+95,PS/2023/032 - BANDARA H.R.T.N.,bandara-ps23032@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:50,17 mins 46 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+96,PS/2023/033 - PILAPITIYA W.M.P.G.S.G.,pilapit-ps23033@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:47,16 mins 2 secs,72.5,5,5,0,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,0,5
+97,PS/2023/034 - DISSANAYAKE R.M.T.D.,dissana-ps23034@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+98,PS/2023/035 - HETTIARACHCHI G.R.,hettiar-ps23035@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:46,15 mins 37 secs,82.5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+99,PS/2023/036 - BALASURIYA B.M.M.I.,balasur-ps23036@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:46,15 mins 29 secs,92.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,5,2.5,2.5
+100,PS/2023/037 - NIMESHA H.K.,nimesha-ps23037@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:46,15 mins 20 secs,72.5,5,5,0,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,0,5
+101,PS/2023/040 - KARUNARATHNE E.K.P.G.,karunar-ps23040@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:51,19 mins 48 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+102,PS/2023/041 - OSHADHA J.G.K.U.,oshadha-ps23041@stu.kln.ac.lk,Finished,3/31/2026 18:41,3/31/2026 18:48,7 mins 30 secs,92.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,5,2.5,2.5
+103,PS/2023/050 - GUNASEKARA W.K.D.,gunasek-ps23050@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+104,PS/2023/051 - VASS P.T.A.,vasspta-ps23051@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+105,PS/2023/052 - GUNATHILAKA M.V.P.,gunathi-ps23052@stu.kln.ac.lk,Finished,3/31/2026 18:40,3/31/2026 18:54,14 mins 34 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+106,PS/2023/054 - NETHMIN P.G.A.S.,nethmin-ps23054@stu.kln.ac.lk,Finished,3/31/2026 18:38,3/31/2026 18:43,4 mins 40 secs,82.5,0,0,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,5,2.5,2.5
+107,PS/2023/055 - FERNANDO S.O.M.,fernand-ps23055@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:49,18 mins 38 secs,90,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,0,5,5
+108,PS/2023/056 - MADHUSANKHA W.G.M.,madhusa-ps23056@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:43,10 mins 3 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+109,PS/2023/057 - ILANGARATHNA I.S.S.,ilangar-ps23057@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:43,12 mins 16 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+110,PS/2023/060 - SANDEEPA W.M.I.,sandeep-ps23060@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:47,13 mins 26 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+111,PS/2023/062 - SANKALPA W.G.R.,sankalp-ps23062@stu.kln.ac.lk,Finished,3/31/2026 18:34,3/31/2026 18:44,10 mins 16 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+112,PS/2023/063 - GAMLATH G.M.I.B.,gamlath-ps23063@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:45,15 mins 11 secs,80,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,0
+113,PS/2023/065 - RODRIGO S.D.,rodrigo-ps23065@stu.kln.ac.lk,Finished,3/31/2026 18:35,3/31/2026 18:52,17 mins 19 secs,75,5,5,0,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,0
+114,PS/2023/066 - M.P.R.P.PATHMATHILAKA,mprppat-ps23066@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+115,PS/2023/068 - WEERASINGHE W.P.R.M.,weerasi-ps23068@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+116,PS/2023/069 - PREMACHANDRA V.S.S.,premach-ps23069@stu.kln.ac.lk,Finished,3/31/2026 18:51,3/31/2026 18:54,3 mins 48 secs,67.5,0,0,5,0,0,5,0,5,5,5,5,5,5,5,5,5,2.5,5,2.5,2.5
+117,PS/2023/078 - PATHUM W.R.S.,pathumw-ps23078@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+118,PS/2023/080 - GAMAGE W.G.U.C.,gamagew-ps23080@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:48,16 mins 3 secs,72.5,5,5,5,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+119,PS/2023/081 - KARUNARATHNA W.A.H.M.R.,karunar-ps23081@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:47,16 mins 48 secs,82.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,5,5
+120,PS/2023/084 - WEERAKOON W.M.T.S.,weerako-ps23084@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:43,11 mins 10 secs,70,5,5,5,0,5,5,5,5,5,5,0,5,5,0,5,5,2.5,0,0,2.5
+121,PS/2023/085 - MADHUMALI H.W.P.S.,madhuma-ps23085@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:45,13 mins 52 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+122,PS/2023/088 - ABEWICKRAMA A.K.,abewick-ps23088@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:46,15 mins 38 secs,70,5,5,0,5,5,0,5,5,5,5,0,5,5,5,5,5,2.5,0,0,2.5
+123,PS/2023/089 - FERNANDO H.S.S.M.,fernand-ps23089@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:49,19 mins 35 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+124,PS/2023/090 - SENANAYAKE W.M.U.D.R.,senanay-ps23090@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:50,18 mins 55 secs,80,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,0
+125,PS/2023/092 - IDAM GEDARA I.G.V.V.,idamged-ps23092@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:53,19 mins 45 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,0,0
+126,PS/2023/095 - IMALSHI H.K.A.,imalshi-ps23095@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:51,19 mins 11 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+127,PS/2023/096 - GARUSINGHE K.S.,garusin-ps23096@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:50,20 mins 1 sec,70,5,5,5,5,5,0,5,5,5,5,5,5,0,0,5,5,2.5,-,-,2.5
+128,PS/2023/097 - SHASHIPRABHA P.G.T.,shaship-ps23097@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:47,13 mins 56 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,5,5
+129,PS/2023/098 - OMANDI W.V.N.,omandiw-ps23098@stu.kln.ac.lk,Finished,3/31/2026 18:46,3/31/2026 18:59,12 mins 31 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,0,2.5,5
+130,PS/2023/099 - ABEGUNAWARDHANA K.I.J.I.,abeguna-ps23099@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:45,13 mins 29 secs,75,5,5,5,0,5,5,5,5,5,5,5,5,5,0,5,5,2.5,-,2.5,0
+131,PS/2023/101 - POLGAMPOLA P.A.B.H.,polgamp-ps23101@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:43,12 mins 22 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+132,PS/2023/102 - AMARASOORIYA U.P.O.V.,amaraso-ps23102@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:43,11 mins 54 secs,82.5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+133,PS/2023/104 - NANDASIRI A.D.N.N.,nandasi-ps23104@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:52,20 mins 1 sec,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+134,PS/2023/107 - GAYANADI K.C.,gayanad-ps23107@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:48,16 mins 46 secs,72.5,5,5,5,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+135,PS/2023/108 - FERNANDO B.K.I.,fernand-ps23108@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:48,16 mins 33 secs,80,5,5,5,0,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,5,2.5
+136,PS/2023/110 - EKANAYAKA R.M.A.D.,ekanaya-ps23110@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:46,15 mins 19 secs,57.5,0,5,5,5,0,0,5,5,5,5,0,5,5,5,0,5,2.5,-,0,0
+137,PS/2023/111 - SAHANMI H.L.T.,sahanmi-ps23111@stu.kln.ac.lk,Finished,3/31/2026 18:38,3/31/2026 18:48,9 mins 57 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+138,PS/2023/112 - WALGAMA S.H.,walgama-ps23112@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:50,19 mins 35 secs,72.5,5,5,5,0,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,0,0
+139,PS/2023/113 - GUNASEKARA P.S.,gunasek-ps23113@stu.kln.ac.lk,Finished,3/31/2026 18:52,3/31/2026 18:59,7 mins 5 secs,72.5,5,5,5,5,5,5,5,5,5,0,5,5,5,0,5,5,-,-,2.5,0
+140,PS/2023/115 - VIMANSA A.A.N.,vimansa-ps23115@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:51,19 mins 34 secs,92.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,5,2.5,2.5
+141,PS/2023/117 - FERNANDO C.A.K.,fernand-ps23117@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:43,12 mins 13 secs,77.5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,0,2.5,0,2.5,2.5
+142,PS/2023/118 - GALAPPATHTHIY R.T.,galappa-ps23118@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:42,11 mins 5 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+143,PS/2023/119 - NAFLA M.M.P.,naflamm-ps23119@stu.kln.ac.lk,Finished,3/31/2026 18:38,3/31/2026 18:48,9 mins 44 secs,75,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,-,0,2.5
+144,PS/2023/121 - GUNAWARDENA A.V.D.H.,gunawar-ps23121@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:50,20 mins,82.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,0,0
+145,PS/2023/122 - THARUNI N.A.S.,tharuni-ps23122@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:47,16 mins 32 secs,82.5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+146,PS/2023/123 - BHAGYA K.D.C.,bhagyak-ps23123@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:49,18 mins 20 secs,82.5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+147,PS/2023/125 - BAHUMANI D.L.I.,bahuman-ps23125@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+148,PS/2023/126 - DULMINI J.D.,dulmini-ps23126@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:41,11 mins 1 sec,75,5,5,0,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,0
+149,PS/2023/127 - THIDAKSHI T.D.,thidaks-ps23127@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:45,14 mins 16 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,5,5
+150,PS/2023/128 - LIYATHMA J.A.S.,liyathm-ps23128@stu.kln.ac.lk,Finished,3/31/2026 18:47,3/31/2026 18:56,9 mins 17 secs,82.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,5,5
+151,PS/2023/131 - DE SILVA W.J.S.P.D.H.,desilva-ps23131@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:45,14 mins 17 secs,90,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,5,0,2.5
+152,PS/2023/132 - DIWYANJALI K.E.T.H.,diwyanj-ps23132@stu.kln.ac.lk,Finished,3/31/2026 18:47,3/31/2026 18:56,8 mins 10 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+153,PS/2023/133 - GAMAARACHCHI B.G.E.N.,gamaara-ps23133@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:47,14 mins 3 secs,82.5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+154,PS/2023/134 - PRASANGIKA A.V.P.S.,prasang-ps23134@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:48,15 mins 9 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+155,PS/2023/136 - SOMATHILAKA H.M.C.,somathi-ps23136@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:45,13 mins 45 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+156,PS/2023/137 - WICKRAMANAYAKA G.M.P.S.,wickram-ps23137@stu.kln.ac.lk,Finished,3/31/2026 18:35,3/31/2026 18:49,13 mins 52 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+157,PS/2023/138 - RUKSHAN W.M.T.,rukshan-ps23138@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:50,17 mins 52 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+158,PS/2023/141 - RAJAPAKSHA R.D.W.,rajapak-ps23141@stu.kln.ac.lk,Finished,3/31/2026 18:34,3/31/2026 18:49,15 mins 4 secs,92.5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,5,5,5
+159,PS/2023/146 - AMARANAYAKA W.P.R.,amarana-ps23146@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:47,15 mins 28 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,5,0
+160,PS/2023/149 - PARANAVITHANA P.D.N.,paranav-ps23149@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:49,17 mins 11 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+161,PS/2023/150 - RANUGGE S.K.,ranugge-ps23150@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:48,18 mins 40 secs,67.5,5,5,5,5,5,0,0,5,5,5,5,0,5,0,5,5,2.5,-,2.5,2.5
+162,PS/2023/151 - KOTHALAWALA K.S.,kothala-ps23151@stu.kln.ac.lk,Finished,3/31/2026 18:43,3/31/2026 18:50,6 mins 32 secs,85,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,5
+163,PS/2023/154 - RATHNAYAKE R.M.C.I.,rathnay-ps23154@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:40,7 mins 18 secs,82.5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+164,PS/2023/155 - KEERTHIRATHNA K.P.P.,keerthi-ps23155@stu.kln.ac.lk,Finished,3/31/2026 18:54,3/31/2026 18:57,2 mins 45 secs,75,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,0,2.5
+165,PS/2023/160 - SAMARASEKARA D.C.,samaras-ps23160@stu.kln.ac.lk,Finished,3/31/2026 18:52,3/31/2026 18:59,6 mins 38 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+166,PS/2023/161 - AMARASINGHA A.M.S.N.K.,amarasi-ps23161@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:49,19 mins 3 secs,72.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,0,5,2.5,0,5,0
+167,PS/2023/165 - RAVIHANSA S.M.D.,ravihan-ps23165@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:44,13 mins 49 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+168,PS/2023/166 - AYUWARDANA H.M.T.D.,ayuward-ps23166@stu.kln.ac.lk,Finished,3/31/2026 18:41,3/31/2026 18:48,6 mins 37 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+169,PS/2023/171 - SIRIWARDANA G.K.W.R.R.D.Z.,siriwar-ps23171@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:41,10 mins 19 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,5,5
+170,PS/2023/172 - DE SILVA U.E.Y.,desilva-ps23172@stu.kln.ac.lk,Finished,3/31/2026 18:44,3/31/2026 18:49,4 mins 46 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+171,PS/2023/174 - W.K.K.KANCHANA,wkkkanc-ps23174@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:50,18 mins,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+172,PS/2023/175 - SITHUMINI P.A.V.,sithumi-ps23175@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:49,18 mins 26 secs,75,5,5,5,0,5,0,5,5,5,5,5,0,5,5,5,5,2.5,5,0,2.5
+173,PS/2023/176 - Y.T.D.S. SENAPATHI,ytdssen-ps23176@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:40,10 mins 29 secs,82.5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+174,PS/2023/178 - PREMASIRI T.D.G.S.M.,premasi-ps23178@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+175,PS/2023/181 - THILAKARATHNA J.M.A.S.,thilaka-ps23181@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:46,15 mins 23 secs,90,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,5
+176,PS/2023/184 - INDUMINI W.A.M.,indumin-ps23184@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:46,15 mins 15 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+177,PS/2023/185 - WIJEYASINGHE I.A.,wijeyas-ps23185@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:41,10 mins 48 secs,72.5,5,0,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+178,PS/2023/186 - RUPASINGHE S.G.R.R.,rupasin-ps23186@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:43,11 mins 11 secs,75,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,0
+179,PS/2023/187 - MADHUPABA A.T.,madhupa-ps23187@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:46,15 mins 52 secs,77.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+180,PS/2023/192 - LAKMALI A.U.M.,lakmali-ps23192@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:50,19 mins 37 secs,90,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,2.5,2.5
+181,PS/2023/193 - NIMSARANI H.T.D.N.T.,nimsara-ps23193@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:47,16 mins 50 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+182,PS/2023/195 - NIMTHARA A.K.H.,nimthar-ps23195@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:48,16 mins 27 secs,85,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,5,2.5,5
+183,PS/2023/200 - WIJENAYAKE W.K.N.,wijenay-ps23200@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:50,19 mins 2 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+184,PS/2023/202 - SHEHARA K.L.S.,shehara-ps23202@stu.kln.ac.lk,Finished,3/31/2026 18:48,3/31/2026 18:55,6 mins 23 secs,82.5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+185,PS/2023/205 - HIMARA H.A.L.,himarah-ps23205@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:50,19 mins 59 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+186,PS/2023/209 - DHARMAKEERTHI D.H.G.I.S.,dharmak-ps23209@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:39,9 mins 20 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+187,PS/2023/210 - MINSADI M.E.,minsadi-ps23210@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:52,19 mins 59 secs,92.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,5,5
+188,PS/2023/211 - DILTHARI E.A.S.,dilthar-ps23211@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:41,10 mins,85,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,5,2.5
+189,PS/2023/213 - CHANDRASIRI M.A.L.M.,chandra-ps23213@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:49,18 mins 24 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+190,PS/2023/220 - HEWAWASAM A.L.L.,hewawas-ps23220@stu.kln.ac.lk,Finished,3/31/2026 18:52,3/31/2026 19:00,7 mins 12 secs,72.5,5,5,0,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,-,-,-
+191,PS/2023/221 - PERERA I.M.M.,pererai-ps23221@stu.kln.ac.lk,Finished,3/31/2026 18:49,3/31/2026 18:55,5 mins 47 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+192,PS/2023/223 - ARACHCHI A.A.D.A.A.,arachch-ps23223@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:38,8 mins 8 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+193,PS/2023/225 - RAJAKARUNA R.M.R.V.,rajakar-ps23225@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:51,19 mins 22 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,0,0,5,2.5
+194,PS/2023/227 - RUPASINGHE M.B.J.,rupasin-ps23227@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:41,10 mins 4 secs,92.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,5,5
+195,PS/2023/229 - SENEVIRATHNA G.P.J.S.,senevir-ps23229@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:40,9 mins 43 secs,82.5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+196,PS/2023/230 - WICKRAMASINGHA A.V.,wickram-ps23230@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+197,PS/2023/231 - IMBULGALA H.T.R.K.,imbulga-ps23231@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+198,PS/2023/232 - M.R.RISHAD AHAMED,mrrisha-ps23232@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+199,PS/2023/233 - VIHANSHA S.A.C.,vihansh-ps23233@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:48,16 mins 58 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+200,PS/2023/234 - WICKRAMATHILAKA W.A.D.R.,wickram-ps23234@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:51,20 mins 49 secs,70,5,5,5,0,5,0,5,5,-,5,5,5,5,5,5,5,2.5,0,2.5,0
+201,PS/2023/239 - KAVEESHVARA M.L.T.S.,kaveesh-ps23239@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:48,15 mins 5 secs,77.5,5,5,5,0,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+202,PS/2023/240 - CHARUKA T.A.,charuka-ps23240@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:52,19 mins 7 secs,82.5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+203,PS/2023/241 - GONAPOLAGE U.M.,gonapol-ps23241@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:47,16 mins 18 secs,80,5,5,5,0,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,0,2.5
+204,PS/2023/248 - SOORIYAARACHCHI S.S.R.,sooriya-ps23248@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:44,14 mins 5 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+205,PS/2023/260 - JAYASEKARA N.P.N.D.,jayasek-ps23260@stu.kln.ac.lk,Finished,3/31/2026 18:35,3/31/2026 18:47,11 mins 19 secs,80,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,0
+206,PS/2023/277 - VAKEESHAN T.,vakeesh-ps23277@stu.kln.ac.lk,Finished,3/31/2026 18:41,3/31/2026 18:49,7 mins 37 secs,85,5,5,5,5,5,0,5,5,5,5,5,5,5,5,5,5,2.5,0,5,2.5
+207,PS/2023/286 - THARUSHI S.H.H.,tharush-ps23286@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:48,17 mins 28 secs,72.5,5,5,5,0,5,0,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+208,PS/2023/289 - INDRACHAPA K.A.A.U.,indrach-ps23289@stu.kln.ac.lk,Finished,3/31/2026 18:30,3/31/2026 18:41,10 mins 36 secs,87.5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,2.5
+209,PS/2023/295 - KARUNARATHNA G.N.D.,karunar-ps23295@stu.kln.ac.lk,Finished,3/31/2026 18:32,3/31/2026 18:46,13 mins 48 secs,82.5,5,5,5,5,5,0,5,5,5,5,5,5,5,0,5,5,2.5,5,2.5,2.5
+210,PS/2023/325 - GAJANAN T.,gajanan-ps23325@stu.kln.ac.lk,Finished,3/31/2026 18:36,3/31/2026 18:52,16 mins 10 secs,82.5,5,5,5,5,5,5,5,5,5,5,5,5,5,0,5,5,2.5,0,2.5,2.5
+211,PS/2023/326 - PUSHPANJALI W.M.N.L.,pushpan-ps23326@stu.kln.ac.lk,Finished,3/31/2026 18:33,3/31/2026 18:49,15 mins 42 secs,72.5,5,5,5,0,5,5,5,5,5,5,5,5,0,5,5,0,2.5,0,2.5,2.5
+212,PS/2023/369 - SATHANA P.,sathana-ps23369@stu.kln.ac.lk,Finished,3/31/2026 18:31,3/31/2026 18:49,18 mins 28 secs,90,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,2.5,0,2.5,5
+213,PS/2023/400 - AHAMED M.A.,ahamedm-ps23400@stu.kln.ac.lk,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+Overall average,,,,,,,81.3,4.89,4.86,4.7,3.37,4.94,2.54,4.94,4.97,4.97,4.97,4.86,4.94,4.94,3.65,4.86,4.92,2.46,0.36,2.57,2.57
